@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuyu Kahve | Alsancak'ta Taze Kavrulmuş Kahve</title>
+<meta name="description" content="Kuyu Kahve: İzmir Alsancak'ta her sabah kavrulan kahveler, el yapımı tatlılar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <a class="logo" href="#top">Kuyu Kahve</a>
+  <button id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="#menu">Kahveler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a>
+    <button id="temaBtn" class="tema" aria-label="Koyu temaya geç">Koyu tema</button>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <h1>Kahveniz bu sabah kavruldu.</h1>
+    <p>Alsancak'ın arka sokağında, her gün 07.00'de fırına verdiğimiz çekirdeklerle filtre ve espresso hazırlıyoruz.</p>
+    <a class="btn" href="#menu">Kahveleri gör</a>
+  </section>
+
+  <section id="menu" class="bolum">
+    <h2>Bugünün menüsü</h2>
+    <div class="filtre" role="group" aria-label="Kategori filtresi">
+      <button class="aktif" data-kat="hepsi">Hepsi</button><button data-kat="sicak">Sıcak</button><button data-kat="soguk">Soğuk</button><button data-kat="tatli">Tatlı</button>
+    </div>
+    <div class="grid">
+      <article class="kart" data-kat="sicak"><figure><img src="img/kupa.svg" alt="Buharı tüten bir fincan filtre kahve"><figcaption>Filtre Kahve</figcaption></figure><p>Etiyopya Yirgacheffe, çiçeksi ve hafif asidik.</p><strong>85 ₺</strong></article>
+      <article class="kart" data-kat="sicak"><figure><img src="img/kupa.svg" alt="Çift shot espresso fincanı"><figcaption>Çift Espresso</figcaption></figure><p>Brezilya ve Kolombiya harmanı, yoğun gövde.</p><strong>75 ₺</strong></article>
+      <article class="kart" data-kat="soguk"><figure><img src="img/kupa.svg" alt="Buzlu soğuk demleme kahve bardağı"><figcaption>Cold Brew</figcaption></figure><p>16 saat soğuk demlenir, şekersiz servis edilir.</p><strong>95 ₺</strong></article>
+      <article class="kart" data-kat="soguk"><figure><img src="img/kupa.svg" alt="Buzlu latte bardağı"><figcaption>Buzlu Latte</figcaption></figure><p>Çift shot espresso, soğuk süt ve buz.</p><strong>100 ₺</strong></article>
+      <article class="kart" data-kat="tatli"><figure><img src="img/kupa.svg" alt="Dilimlenmiş limonlu cheesecake"><figcaption>Limonlu Cheesecake</figcaption></figure><p>Her sabah mutfakta pişirilir.</p><strong>120 ₺</strong></article>
+      <article class="kart" data-kat="tatli"><figure><img src="img/kupa.svg" alt="Fındıklı brownie dilimi"><figcaption>Fındıklı Brownie</figcaption></figure><p>Bitter çikolata ve Giresun fındığı.</p><strong>90 ₺</strong></article>
+    </div>
+  </section>
+
+  <section id="hakkimizda" class="bolum iki">
+    <article>
+      <h2>Hakkımızda</h2>
+      <p>2021'de iki arkadaşın küçük bir kavurma makinesiyle başladığı Kuyu Kahve, bugün Alsancak'ta 30 kişilik bir kafe. Çekirdekleri küçük üreticilerden alıyor, her partiyi kendimiz tadıyoruz.</p>
+      <address>Kıbrıs Şehitleri Cd. No:12, Alsancak, İzmir<br>Her gün 08.00–22.00</address>
+    </article>
+    <div id="sss">
+      <h2>Sıkça sorulan sorular</h2>
+      <div class="sss-oge"><button aria-expanded="false">Çekirdek satıyor musunuz?</button><p hidden>Evet, 250 g ve 1 kg paketlerde, öğütme seçeneğiyle.</p></div>
+      <div class="sss-oge"><button aria-expanded="false">Rezervasyon gerekli mi?</button><p hidden>Hayır, ancak 6 kişiden büyük gruplar için formdan yazmanız yeterli.</p></div>
+      <div class="sss-oge"><button aria-expanded="false">Süt alternatifi var mı?</button><p hidden>Yulaf ve badem sütü aynı fiyata sunulur.</p></div>
+    </div>
+  </section>
+
+  <section id="iletisim" class="bolum">
+    <h2>Bize yazın</h2>
+    <form id="form" action="islem.php" method="POST" novalidate>
+      <label for="ad">Adınız</label><input id="ad" name="ad" type="text"><span class="hata" data-for="ad"></span>
+      <label for="email">E-posta</label><input id="email" name="email" type="email"><span class="hata" data-for="email"></span>
+      <label for="konu">Konu</label>
+      <select id="konu" name="konu"><option>Soru</option><option>Grup rezervasyonu</option><option>Toptan çekirdek</option></select>
+      <label for="mesaj">Mesajınız <small id="sayac">0 / 300</small></label>
+      <textarea id="mesaj" name="mesaj" rows="4" maxlength="300"></textarea><span class="hata" data-for="mesaj"></span>
+      <button class="btn" type="submit">Mesajı gönder</button>
+    </form>
+  </section>
+</main>
+<footer class="alt"><p>© 2026 Kuyu Kahve · Alsancak, İzmir · merhaba@kuyukahve.example</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
