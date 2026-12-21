@@ -1,4 +1,4 @@
-# Kuyu Kahve
+<img width="1901" height="551" alt="Ekran görüntüsü 2026-12-21 184312" src="https://github.com/user-attachments/assets/a14daa65-6912-4e76-81e4-ce5e0de8dc14" /># Kuyu Kahve
 
 İzmir Alsancak'ta kurgusal bir kavurma kafe için hazırlanmış, Konak MYO Web Tasarımı dersi ödevi web sitesi.
 
@@ -17,6 +17,11 @@ Semantik HTML5, CSS3 (Flexbox, Grid, Media Queries), JavaScript (DOM), PHP, Git/
 Ana `#0F4C5C`, vurgu `#F29E4C`, arka plan `#F2F6F5`. Başlık: Bricolage Grotesque, metin: Karla.
 
 ## Ekran görüntüleri
+ https://hizliresim.com/gwlv4bjjf
+ https://hizliresim.com/6ggxhkqds
+ https://hizliresim.com/lnkltnz1q
+ https://hizliresim.com/ao4qsxagc
+
 
 
 ## Çalıştırma
