@@ -42,7 +42,7 @@ document.querySelectorAll('.sss-oge button').forEach(btn => btn.addEventListener
 // 5) Canlı karakter sayacı
 const mesaj = document.getElementById('mesaj');
 const sayac = document.getElementById('sayac');
-mesaj.addEventListener('input', () => { sayac.textContent = mesaj.value.length + ' / 300'; });
+mesaj.addEventListener('input', () => { sayac.textContent = mesaj.value.length + ' / 500'; });
 
 // 6) Form doğrulama (sayfa yenilenmeden, DOM tabanlı hata mesajları)
 const form = document.getElementById('form');
@@ -59,6 +59,7 @@ form.addEventListener('submit', e => {
   const emailDeseni = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   hataYaz('ad', ad === '' ? 'Adınızı yazın.' : '');
   hataYaz('email', email === '' ? 'E-posta adresinizi yazın.' : !emailDeseni.test(email) ? 'Geçerli bir e-posta yazın, örneğin ad@site.com.' : '');
+  hataYaz('konu', form.konu.value === '' ? 'Lütfen bir konu seçin.' : '');
   hataYaz('mesaj', msj.length < 10 ? 'Mesajınız en az 10 karakter olmalı.' : '');
   if (form.querySelector('.gecersiz')) { form.querySelector('.gecersiz').focus(); return; }
   form.submit(); // doğrulama geçti: veriler POST ile islem.php'ye gider

@@ -9,7 +9,7 @@ function temizle($alan) {
 $ad = temizle('ad'); $email = temizle('email'); $konu = temizle('konu'); $mesaj = temizle('mesaj');
 
 // Sunucu tarafı kontrol (JS kapalı olsa bile korur)
-if ($ad === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || mb_strlen($mesaj) < 10) {
+if ($ad === '' || $konu === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || mb_strlen($mesaj) < 10) {
     http_response_code(400);
     exit('Eksik veya hatalı bilgi. Lütfen formu yeniden doldurun. <a href="index.html#iletisim">Forma dön</a>');
 }
