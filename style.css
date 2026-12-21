@@ -15,7 +15,7 @@ nav a:hover{color:var(--ana)}
 .menu-btn{display:none}
 button{font:inherit;cursor:pointer}
 .tema,.menu-btn,.filtre button{background:none;border:1px solid var(--cizgi);color:var(--yazi);padding:.35rem .8rem;border-radius:6px}
-.hero{padding:12vh 5vw 10vh;max-width:900px}
+.hero{padding:12vh 5vw 10vh;max-width:1100px;margin:auto}
 .hero h1{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;margin:0 0 1rem;color:var(--ana)}
 .hero p{max-width:52ch;font-size:1.2rem}
 .btn{display:inline-block;background:var(--vurgu);color:#16282c;font-weight:600;padding:.7rem 1.4rem;border:0;border-radius:6px;text-decoration:none}
