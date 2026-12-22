@@ -17,7 +17,6 @@ Semantik HTML5, CSS3 (Flexbox, Grid, Media Queries), JavaScript (DOM), PHP, Git/
 Ana `#0F4C5C`, vurgu `#F29E4C`, arka plan `#F2F6F5`. Başlık: Bricolage Grotesque, metin: Karla.
 
 ## Ekran görüntüleri
- https://hizliresim.com/ao4qsxagc
 
 ![Masaüstü ana sayfa](https://i.hizliresim.com/gwlv4bjjf.png)
 
