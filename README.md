@@ -17,12 +17,15 @@ Semantik HTML5, CSS3 (Flexbox, Grid, Media Queries), JavaScript (DOM), PHP, Git/
 Ana `#0F4C5C`, vurgu `#F29E4C`, arka plan `#F2F6F5`. Başlık: Bricolage Grotesque, metin: Karla.
 
 ## Ekran görüntüleri
- https://hizliresim.com/gwlv4bjjf
- https://hizliresim.com/6ggxhkqds
- https://hizliresim.com/lnkltnz1q
  https://hizliresim.com/ao4qsxagc
 
+![Masaüstü ana sayfa](https://i.hizliresim.com/gwlv4bjjf.png)
 
+![Masaüstü menü](https://i.hizliresim.com/6ggxhkqds.png)
+
+![Sıkça Sorulanlar](https://i.hizliresim.com/lnkltnz1q.png)
+
+![İletişim Formu](https://i.hizliresim.com/ao4qsxagc.png)
 
 ## Çalıştırma
 PHP gerektiği için yerelde: `php -S localhost:8000`
