@@ -1,4 +1,5 @@
-<img width="1901" height="551" alt="Ekran görüntüsü 2026-12-21 184312" src="https://github.com/user-attachments/assets/a14daa65-6912-4e76-81e4-ce5e0de8dc14" /># Kuyu Kahve
+<img width="1901" height="551" alt="<img width="1660" height="609" alt="Ekran görüntüsü 2026-12-29 051245" src="https://github.com/user-attachments/assets/e757cbba-1c82-4e2b-9267-18ad5999a539" />
+" /># Kuyu Kahve
 
 İzmir Alsancak'ta kurgusal bir kavurma kafe için hazırlanmış, Konak MYO Web Tasarımı dersi ödevi web sitesi.
 
