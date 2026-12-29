@@ -18,13 +18,13 @@ Ana `#0F4C5C`, vurgu `#F29E4C`, arka plan `#F2F6F5`. Başlık: Bricolage Grotesq
 
 ## Ekran görüntüleri
 
-![Masaüstü ana sayfa](https://i.hizliresim.com/gwlv4bjjf.png)
+![Masaüstü ana sayfa](https://hizliresim.com/llfpxkw3v)
 
-![Masaüstü menü](https://i.hizliresim.com/6ggxhkqds.png)
+![Masaüstü menü](https://hizliresim.com/e1hefoxk0)
 
-![Sıkça Sorulanlar](https://i.hizliresim.com/lnkltnz1q.png)
+![Sıkça Sorulanlar](https://hizliresim.com/rmsh7bqgq)
 
-![İletişim Formu](https://i.hizliresim.com/ao4qsxagc.png)
+![İletişim Formu](https://hizliresim.com/mdytzl4xg)
 
 ## Çalıştırma
 PHP gerektiği için yerelde: `php -S localhost:8000`
